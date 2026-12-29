@@ -1,0 +1,16 @@
+-- SQL | load_network.psql | psql inside the database service
+\set ON_ERROR_STOP on
+\set zones `cat /lab/geofences.geojson`
+\set roads `cat /lab/roads.geojson`
+BEGIN;
+INSERT INTO geofences(name,kind,limit_kmh,boundary)
+SELECT f->'properties'->>'name', f->'properties'->>'kind',
+       (f->'properties'->>'limit_kmh')::smallint, ST_GeomFromGeoJSON(f->'geometry')
+FROM jsonb_array_elements(:'zones'::jsonb->'features') AS f
+ON CONFLICT (name) DO UPDATE SET kind=EXCLUDED.kind,limit_kmh=EXCLUDED.limit_kmh,
+                                 boundary=EXCLUDED.boundary;
+INSERT INTO routes(path)
+SELECT ST_GeomFromGeoJSON(f->'geometry')
+FROM jsonb_array_elements(:'roads'::jsonb->'features') AS f
+WHERE NOT EXISTS (SELECT 1 FROM routes r WHERE ST_Equals(r.path, ST_GeomFromGeoJSON(f->'geometry')));
+COMMIT;

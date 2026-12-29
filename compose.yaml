@@ -1,0 +1,44 @@
+name: fleetscope
+services:
+  database:
+    image: timescale/timescaledb-ha:pg16.3-ts2.15.2-all
+    environment:
+      POSTGRES_DB: fleetscope
+      POSTGRES_USER: fleetscope
+      POSTGRES_PASSWORD: ${FLEETSCOPE_DB_PASSWORD:?Set FLEETSCOPE_DB_PASSWORD}
+      TIMESCALEDB_TELEMETRY: "off"
+      NO_TS_TUNE: "true"
+    volumes:
+      - data:/home/postgres/pgdata/data
+      - ./database/001_legacy_schema.sql:/docker-entrypoint-initdb.d/100_legacy.sql:ro
+      - ./database/002_target_postgis_partitioned.sql:/docker-entrypoint-initdb.d/110_postgis.sql:ro
+      - ./database/003_timescaledb_hypertable.sql:/docker-entrypoint-initdb.d/120_series.sql:ro
+      - ./database/load_network.psql:/docker-entrypoint-initdb.d/130_network.sql:ro
+      - ./database:/lab:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U fleetscope -d fleetscope && psql -U fleetscope -d fleetscope -Atc 'SELECT 1 FROM telemetry_hourly_stats LIMIT 0'"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+  redis:
+    image: redis:7.4-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  telemetry-api:
+    build: ./services
+    read_only: true
+    environment:
+      FLEETSCOPE_HOST: "0.0.0.0"
+      FLEETSCOPE_PORT: "8000"
+    ports:
+      - "127.0.0.1:${FLEETSCOPE_PORT:-8080}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health',timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+volumes:
+  data:

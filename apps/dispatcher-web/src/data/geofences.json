@@ -1,0 +1,429 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Казань Юг",
+        "kind": "hub",
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              49.257,
+              55.643
+            ],
+            [
+              49.284,
+              55.642
+            ],
+            [
+              49.291,
+              55.654
+            ],
+            [
+              49.265,
+              55.657
+            ],
+            [
+              49.257,
+              55.643
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Челны Запад",
+        "kind": "hub",
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              52.27,
+              55.659
+            ],
+            [
+              52.299,
+              55.662
+            ],
+            [
+              52.295,
+              55.675
+            ],
+            [
+              52.277,
+              55.673
+            ],
+            [
+              52.27,
+              55.659
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Бугульма Север",
+        "kind": "hub",
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              52.727,
+              54.59
+            ],
+            [
+              52.749,
+              54.586
+            ],
+            [
+              52.762,
+              54.594
+            ],
+            [
+              52.743,
+              54.604
+            ],
+            [
+              52.727,
+              54.59
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Елабуга Север",
+        "kind": "industrial",
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              52.023,
+              55.797
+            ],
+            [
+              52.071,
+              55.798
+            ],
+            [
+              52.082,
+              55.825
+            ],
+            [
+              52.035,
+              55.828
+            ],
+            [
+              52.023,
+              55.797
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нижнекамск Восток",
+        "kind": "industrial",
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.891,
+              55.586
+            ],
+            [
+              51.947,
+              55.588
+            ],
+            [
+              51.949,
+              55.611
+            ],
+            [
+              51.901,
+              55.617
+            ],
+            [
+              51.891,
+              55.586
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Альметьевск Запад",
+        "kind": "industrial",
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              52.174,
+              54.896
+            ],
+            [
+              52.227,
+              54.887
+            ],
+            [
+              52.233,
+              54.914
+            ],
+            [
+              52.185,
+              54.922
+            ],
+            [
+              52.174,
+              54.896
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "М-7 Шали",
+        "kind": "speed",
+        "synthetic": true,
+        "limit_kmh": 60
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              49.637,
+              55.672
+            ],
+            [
+              49.688,
+              55.657
+            ],
+            [
+              49.7,
+              55.663
+            ],
+            [
+              49.654,
+              55.68
+            ],
+            [
+              49.637,
+              55.672
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "М-7 Вятка",
+        "kind": "speed",
+        "synthetic": true,
+        "limit_kmh": 70
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.468,
+              55.667
+            ],
+            [
+              51.52,
+              55.678
+            ],
+            [
+              51.517,
+              55.685
+            ],
+            [
+              51.461,
+              55.674
+            ],
+            [
+              51.468,
+              55.667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Р-239 Кама",
+        "kind": "speed",
+        "synthetic": true,
+        "limit_kmh": 60
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              49.946,
+              55.365
+            ],
+            [
+              49.98,
+              55.306
+            ],
+            [
+              49.995,
+              55.309
+            ],
+            [
+              49.958,
+              55.375
+            ],
+            [
+              49.946,
+              55.365
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Р-239 Чистополь",
+        "kind": "speed",
+        "synthetic": true,
+        "limit_kmh": 40
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.515,
+              55.321
+            ],
+            [
+              50.554,
+              55.318
+            ],
+            [
+              50.568,
+              55.333
+            ],
+            [
+              50.535,
+              55.337
+            ],
+            [
+              50.515,
+              55.321
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Заинск Восток",
+        "kind": "restricted",
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              52.033,
+              55.273
+            ],
+            [
+              52.047,
+              55.27
+            ],
+            [
+              52.066,
+              55.312
+            ],
+            [
+              52.054,
+              55.316
+            ],
+            [
+              52.033,
+              55.273
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Челны Набережная",
+        "kind": "restricted",
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              52.348,
+              55.745
+            ],
+            [
+              52.405,
+              55.774
+            ],
+            [
+              52.396,
+              55.778
+            ],
+            [
+              52.34,
+              55.749
+            ],
+            [
+              52.348,
+              55.745
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

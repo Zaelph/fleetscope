@@ -1,0 +1,373 @@
+{
+  "migration_1m": {
+    "run": {
+      "started_utc": "2026-12-29T12:56:03.192619+00:00",
+      "python": "3.13.13",
+      "sqlite": "3.50.4",
+      "os": "Windows",
+      "machine": "AMD64"
+    },
+    "rows": 1000000,
+    "batch_size": 10000,
+    "crash_after_batch": 50,
+    "checkpoint": 500000,
+    "resume": {
+      "batches": 50,
+      "scanned": 500000,
+      "inserted": 485124,
+      "quarantined": 9721,
+      "ignored": 5155
+    },
+    "replay": {
+      "batches": 100,
+      "scanned": 1000000,
+      "inserted": 0,
+      "quarantined": 0,
+      "ignored": 1000000
+    },
+    "clean": {
+      "status": "PASS",
+      "levels": {
+        "1_counts": {
+          "ok": true,
+          "source_total": 1000000,
+          "deduped": 10309,
+          "target_valid": 970246,
+          "target_quarantine": 19445
+        },
+        "2_keys": {
+          "ok": true,
+          "missing_in_target": [],
+          "extra_in_target": [],
+          "registry_mismatches": []
+        },
+        "3_sha256": {
+          "ok": true,
+          "mismatched_batches": [],
+          "changed_row_ids": [],
+          "total_batches": 100,
+          "sample_digests": [
+            {
+              "batch": 0,
+              "source": "248fa2d68b07eacc333cabeb41c6a54ad33c3feaeefb5ac25df6e77211bf749e",
+              "target": "248fa2d68b07eacc333cabeb41c6a54ad33c3feaeefb5ac25df6e77211bf749e"
+            },
+            {
+              "batch": 1,
+              "source": "e215bd8db3b5cf617de2ee1d6e79e3e007846776ead47c96dbe7889de10ca8e5",
+              "target": "e215bd8db3b5cf617de2ee1d6e79e3e007846776ead47c96dbe7889de10ca8e5"
+            },
+            {
+              "batch": 49,
+              "source": "84e5ed58566326ce825e096b0b4d430aa2fd762f178e7e8d71893a42b32ceae1",
+              "target": "84e5ed58566326ce825e096b0b4d430aa2fd762f178e7e8d71893a42b32ceae1"
+            },
+            {
+              "batch": 50,
+              "source": "40f7081df7c2a1654bd370c446896c3903133edab0e5f50b2076aee23e93afca",
+              "target": "40f7081df7c2a1654bd370c446896c3903133edab0e5f50b2076aee23e93afca"
+            },
+            {
+              "batch": 99,
+              "source": "a2a611311b8581c43e9b0a2d905ea6231923bd10f6af10e2f40bcd64931cbf2f",
+              "target": "a2a611311b8581c43e9b0a2d905ea6231923bd10f6af10e2f40bcd64931cbf2f"
+            }
+          ]
+        },
+        "4_business": {
+          "ok": true,
+          "source": {
+            "distance_km": 125204.77103766099,
+            "mean_speed_kmh": 44.750009275998046,
+            "vehicles": 500
+          },
+          "target": {
+            "distance_km": 125204.77103766099,
+            "mean_speed_kmh": 44.750009275998046,
+            "vehicles": 500
+          }
+        },
+        "5_geometry": {
+          "ok": true,
+          "tolerance_m": 0.5,
+          "row_id": null,
+          "delta_m": 0.0
+        }
+      }
+    },
+    "injected_row_id": 500000,
+    "corrupted": {
+      "status": "DETECTED",
+      "levels": {
+        "1_counts": {
+          "ok": true,
+          "source_total": 1000000,
+          "deduped": 10309,
+          "target_valid": 970246,
+          "target_quarantine": 19445
+        },
+        "2_keys": {
+          "ok": true,
+          "missing_in_target": [],
+          "extra_in_target": [],
+          "registry_mismatches": []
+        },
+        "3_sha256": {
+          "ok": false,
+          "mismatched_batches": [
+            49
+          ],
+          "changed_row_ids": [
+            500000
+          ],
+          "total_batches": 100,
+          "sample_digests": [
+            {
+              "batch": 0,
+              "source": "248fa2d68b07eacc333cabeb41c6a54ad33c3feaeefb5ac25df6e77211bf749e",
+              "target": "248fa2d68b07eacc333cabeb41c6a54ad33c3feaeefb5ac25df6e77211bf749e"
+            },
+            {
+              "batch": 1,
+              "source": "e215bd8db3b5cf617de2ee1d6e79e3e007846776ead47c96dbe7889de10ca8e5",
+              "target": "e215bd8db3b5cf617de2ee1d6e79e3e007846776ead47c96dbe7889de10ca8e5"
+            },
+            {
+              "batch": 49,
+              "source": "84e5ed58566326ce825e096b0b4d430aa2fd762f178e7e8d71893a42b32ceae1",
+              "target": "2e39daf7e59c4b556c08554f5c39ca215f1de727d51b92407011a11e1eb2087e"
+            },
+            {
+              "batch": 50,
+              "source": "40f7081df7c2a1654bd370c446896c3903133edab0e5f50b2076aee23e93afca",
+              "target": "40f7081df7c2a1654bd370c446896c3903133edab0e5f50b2076aee23e93afca"
+            },
+            {
+              "batch": 99,
+              "source": "a2a611311b8581c43e9b0a2d905ea6231923bd10f6af10e2f40bcd64931cbf2f",
+              "target": "a2a611311b8581c43e9b0a2d905ea6231923bd10f6af10e2f40bcd64931cbf2f"
+            }
+          ]
+        },
+        "4_business": {
+          "ok": false,
+          "source": {
+            "distance_km": 125204.77103766099,
+            "mean_speed_kmh": 44.750009275998046,
+            "vehicles": 500
+          },
+          "target": {
+            "distance_km": 125204.77218460263,
+            "mean_speed_kmh": 44.750009275998046,
+            "vehicles": 500
+          }
+        },
+        "5_geometry": {
+          "ok": false,
+          "tolerance_m": 0.5,
+          "row_id": 500000,
+          "delta_m": 11.999999999816646
+        }
+      }
+    },
+    "seconds": {
+      "generate": 2.3103135999990627,
+      "crash_reopen_resume": 17.303662999998778,
+      "replay": 4.519469999941066,
+      "clean_check": 13.329851499991491,
+      "corrupt_check": 13.026988300029188
+    },
+    "total_seconds": 50.505131800076924,
+    "migration_rows_per_second": 57791.23183340259
+  },
+  "migration_250k": {
+    "run": {
+      "started_utc": "2026-12-29T12:58:20.677951+00:00",
+      "python": "3.13.13",
+      "sqlite": "3.50.4",
+      "os": "Windows",
+      "machine": "AMD64"
+    },
+    "rows": 250000,
+    "batch_size": 10000,
+    "crash_after_batch": 12,
+    "checkpoint": 120000,
+    "resume": {
+      "batches": 13,
+      "scanned": 130000,
+      "inserted": 126133,
+      "quarantined": 2527,
+      "ignored": 1340
+    },
+    "replay": {
+      "batches": 25,
+      "scanned": 250000,
+      "inserted": 0,
+      "quarantined": 0,
+      "ignored": 250000
+    },
+    "clean": {
+      "status": "PASS",
+      "levels": {
+        "1_counts": {
+          "ok": true,
+          "source_total": 250000,
+          "deduped": 2577,
+          "target_valid": 242560,
+          "target_quarantine": 4863
+        },
+        "2_keys": {
+          "ok": true,
+          "missing_in_target": [],
+          "extra_in_target": [],
+          "registry_mismatches": []
+        },
+        "3_sha256": {
+          "ok": true,
+          "mismatched_batches": [],
+          "changed_row_ids": [],
+          "total_batches": 25,
+          "sample_digests": [
+            {
+              "batch": 0,
+              "source": "248fa2d68b07eacc333cabeb41c6a54ad33c3feaeefb5ac25df6e77211bf749e",
+              "target": "248fa2d68b07eacc333cabeb41c6a54ad33c3feaeefb5ac25df6e77211bf749e"
+            },
+            {
+              "batch": 1,
+              "source": "e215bd8db3b5cf617de2ee1d6e79e3e007846776ead47c96dbe7889de10ca8e5",
+              "target": "e215bd8db3b5cf617de2ee1d6e79e3e007846776ead47c96dbe7889de10ca8e5"
+            },
+            {
+              "batch": 24,
+              "source": "13335689bd68bd9558475a0ac92d13ce44f07c8d3215580f9e8fad195f12f359",
+              "target": "13335689bd68bd9558475a0ac92d13ce44f07c8d3215580f9e8fad195f12f359"
+            }
+          ]
+        },
+        "4_business": {
+          "ok": true,
+          "source": {
+            "distance_km": 31251.38344561477,
+            "mean_speed_kmh": 44.75,
+            "vehicles": 500
+          },
+          "target": {
+            "distance_km": 31251.38344561477,
+            "mean_speed_kmh": 44.75,
+            "vehicles": 500
+          }
+        },
+        "5_geometry": {
+          "ok": true,
+          "tolerance_m": 0.5,
+          "row_id": null,
+          "delta_m": 0.0
+        }
+      }
+    },
+    "injected_row_id": 125000,
+    "corrupted": {
+      "status": "DETECTED",
+      "levels": {
+        "1_counts": {
+          "ok": true,
+          "source_total": 250000,
+          "deduped": 2577,
+          "target_valid": 242560,
+          "target_quarantine": 4863
+        },
+        "2_keys": {
+          "ok": true,
+          "missing_in_target": [],
+          "extra_in_target": [],
+          "registry_mismatches": []
+        },
+        "3_sha256": {
+          "ok": false,
+          "mismatched_batches": [
+            12
+          ],
+          "changed_row_ids": [
+            125000
+          ],
+          "total_batches": 25,
+          "sample_digests": [
+            {
+              "batch": 0,
+              "source": "248fa2d68b07eacc333cabeb41c6a54ad33c3feaeefb5ac25df6e77211bf749e",
+              "target": "248fa2d68b07eacc333cabeb41c6a54ad33c3feaeefb5ac25df6e77211bf749e"
+            },
+            {
+              "batch": 1,
+              "source": "e215bd8db3b5cf617de2ee1d6e79e3e007846776ead47c96dbe7889de10ca8e5",
+              "target": "e215bd8db3b5cf617de2ee1d6e79e3e007846776ead47c96dbe7889de10ca8e5"
+            },
+            {
+              "batch": 24,
+              "source": "13335689bd68bd9558475a0ac92d13ce44f07c8d3215580f9e8fad195f12f359",
+              "target": "13335689bd68bd9558475a0ac92d13ce44f07c8d3215580f9e8fad195f12f359"
+            }
+          ]
+        },
+        "4_business": {
+          "ok": false,
+          "source": {
+            "distance_km": 31251.38344561477,
+            "mean_speed_kmh": 44.75,
+            "vehicles": 500
+          },
+          "target": {
+            "distance_km": 31251.38459255641,
+            "mean_speed_kmh": 44.75,
+            "vehicles": 500
+          }
+        },
+        "5_geometry": {
+          "ok": false,
+          "tolerance_m": 0.5,
+          "row_id": 125000,
+          "delta_m": 11.999999999816646
+        }
+      }
+    },
+    "seconds": {
+      "generate": 0.5888170000398532,
+      "crash_reopen_resume": 2.985011800075881,
+      "replay": 1.1943349000066519,
+      "clean_check": 3.2419506000587717,
+      "corrupt_check": 3.351600700058043
+    },
+    "total_seconds": 11.378038499969989,
+    "migration_rows_per_second": 83751.762721221
+  },
+  "telemetry_stress": {
+    "run": {
+      "started_utc": "2026-12-29T12:58:20.677951+00:00",
+      "python": "3.13.13",
+      "sqlite": "3.50.4",
+      "os": "Windows",
+      "machine": "AMD64"
+    },
+    "vehicles": 500,
+    "packets": 50000,
+    "seconds": 0.28155,
+    "packets/sec": 177588.3502042266,
+    "counts": {
+      "ACCEPTED": 50000
+    },
+    "latency_ms": {
+      "p50": 0.005,
+      "p95": 0.0085,
+      "p99": 0.0129
+    },
+    "scope": "single-thread Ingestor.ingest, route check on, prebuilt packets, no HTTP or DB"
+  },
+  "postgres_smoke": "﻿12|t\n13|t\npolicy_compression\npolicy_refresh_continuous_aggregate\npolicy_retention\nPostgreSQL 16.3 (Ubuntu 16.3-1.pgdg22.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0, 64-bit|3.4.2|2.15.2\nBEGIN\nDO\nINSERT 0 8\nINSERT 0 1\nINSERT 0 1\n1\n4\n8\nUPDATE 1\n8\nDO\nCOMMIT\nCALL\n2026-05-01 23:00:00+00|A|1|10.5|10.5\n2026-05-02 00:00:00+00|A|2|10|10\nDO\nBEGIN\nSET\n1|13|boundary|\n3|13|boundary|\n8|13|boundary|\n1|14|0101000020E61000009A99999999194A409A99999999D94B40|0|0\n3|14|0101000020E6100000F7B0959999194A40FBF675E09CD94B40|0.000999991994301353|0\n8|14|0101000020E610000054CA919999194A405D545227A0D94B40|0.0019999840047545416|0\nA|2026-05-02|0102000020E6100000020000009A99999999194A40FDF675E09CD94B409A99999999194A4061545227A0D94B40\nCREATE VIEW\nCREATE VIEW\n8|1|3|4|t\nCREATE VIEW\n0|fbf0e2ac33938a8816b722852949857124c562952b955e6b4d829954d5cd9e08|fbf0e2ac33938a8816b722852949857124c562952b955e6b4d829954d5cd9e08|t\nsource|1|10.166666666666666|0.022239015940000002\ntarget|1|10.166666666666666|0.022239015940000002\nROLLBACK\nUPDATE 1\nBEGIN\nSET\n1|13|boundary|\n3|13|boundary|\n8|13|boundary|\n1|14|0101000020E61000009A99999999194A409A99999999D94B40|0|0\n3|14|0101000020E6100000567B919999194A400D0FBF69A0D94B40|0.002079167813977042|0\n8|14|0101000020E610000054CA919999194A405D545227A0D94B40|0.0019999840047545416|0\nA|2026-05-02|0102000020E6100000020000009A99999999194A40130FBF69A0D94B409A99999999194A4061545227A0D94B40\nCREATE VIEW\nCREATE VIEW\n8|1|3|4|t\nCREATE VIEW\n0|fbf0e2ac33938a8816b722852949857124c562952b955e6b4d829954d5cd9e08|c84d6261ac0de959fb016204feaa618b16770d707b11eb63c69a52d5924f1917|f\nsource|1|10.166666666666666|0.022239015940000002\ntarget|1|10.166666666666666|0.024\n3|12\nROLLBACK\n",
+  "sql_files": {
+    "001_legacy_schema.sql": "-- SQL | 001_legacy_schema.sql | PostgreSQL 16\nBEGIN;\nSET LOCAL TIME ZONE 'UTC';\nCREATE TABLE legacy_gps_raw (\n    row_id bigint PRIMARY KEY CHECK (row_id > 0),\n    device_id text NOT NULL,\n    boot_epoch bigint NOT NULL,\n    seq_no bigint NOT NULL,\n    event_local text NOT NULL,\n    lat_raw text NOT NULL,\n    lon_raw text NOT NULL,\n    speed_raw text NOT NULL\n);\nCREATE INDEX legacy_packet_idx ON legacy_gps_raw(device_id, boot_epoch, seq_no, row_id);\nCREATE TABLE migration_checkpoints (\n    job text PRIMARY KEY,\n    last_row_id bigint NOT NULL CHECK (last_row_id >= 0)\n);\nINSERT INTO migration_checkpoints VALUES ('legacy', 0);\n\nCREATE FUNCTION legacy_number(raw text) RETURNS double precision\nLANGUAGE sql IMMUTABLE STRICT PARALLEL SAFE AS $$\n    SELECT CASE WHEN raw ~ '^[+-]?[0-9]+([.,][0-9]+)?$'\n                 AND pg_input_is_valid(replace(raw, ',', '.'), 'double precision')\n                THEN replace(raw, ',', '.')::double precision END\n$$;\n\nCREATE VIEW legacy_normalized AS\nWITH parsed AS (\n    SELECT row_id, device_id, boot_epoch, seq_no,\n           CASE WHEN event_local ~ '^[0-9]{2}\\.[0-9]{2}\\.[0-9]{4} ([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]$'\n                THEN substr(event_local,7,4)||'-'||substr(event_local,4,2)||'-'||\n                     left(event_local,2)||substr(event_local,11) END AS stamp,\n           legacy_number(lat_raw) AS lat, legacy_number(lon_raw) AS lon,\n           legacy_number(speed_raw) AS speed_kmh\n    FROM legacy_gps_raw\n), typed AS (\n    SELECT *, CASE WHEN pg_input_is_valid(stamp, 'timestamp')\n                   THEN stamp::timestamp AT TIME ZONE INTERVAL '+03:00' END AS event_time_utc\n    FROM parsed\n)\nSELECT row_id, device_id, boot_epoch, seq_no, event_time_utc, lat, lon, speed_kmh,\n       CASE WHEN event_time_utc IS NULL THEN 'INVALID_TIME'\n            WHEN event_time_utc < '2020-01-01 00:00:00+00'::timestamptz OR\n                 event_time_utc >= '2030-01-01 00:00:00+00'::timestamptz THEN 'OUT_OF_RANGE'\n            WHEN lat IS NULL OR lon IS NULL OR abs(lat)>90 OR abs(lon)>180 THEN 'INVALID_COORD'\n            WHEN speed_kmh IS NULL OR speed_kmh NOT BETWEEN 0 AND 250 THEN 'INVALID_SPEED'\n       END AS reason\nFROM typed;\nCOMMIT;\n",
+    "002_target_postgis_partitioned.sql": "-- SQL | 002_target_postgis_partitioned.sql | PostgreSQL 16 + PostGIS 3.4\nBEGIN;\nCREATE EXTENSION IF NOT EXISTS postgis;\nSET LOCAL TIME ZONE 'UTC';\n\n-- A partitioned UNIQUE must include the partition key. Bind each identity\n-- to exactly one timestamp (or to a rejected row) in a global registry.\nCREATE TABLE target_keys (\n    row_id bigint PRIMARY KEY CHECK (row_id > 0),\n    device_id text NOT NULL,\n    boot_epoch bigint NOT NULL,\n    seq_no bigint NOT NULL,\n    event_time_utc timestamptz,\n    rejected boolean GENERATED ALWAYS AS (event_time_utc IS NULL) STORED,\n    UNIQUE (device_id, boot_epoch, seq_no),\n    UNIQUE (row_id, device_id, boot_epoch, seq_no, event_time_utc),\n    UNIQUE (row_id, device_id, boot_epoch, seq_no, rejected)\n);\nCREATE TABLE target_telemetry (\n    row_id bigint NOT NULL,\n    device_id text NOT NULL,\n    boot_epoch bigint NOT NULL,\n    seq_no bigint NOT NULL,\n    event_time_utc timestamptz NOT NULL CHECK (isfinite(event_time_utc)),\n    lat double precision NOT NULL CHECK (lat BETWEEN -90 AND 90),\n    lon double precision NOT NULL CHECK (lon BETWEEN -180 AND 180),\n    speed_kmh double precision NOT NULL CHECK (speed_kmh BETWEEN 0 AND 250),\n    position geography(Point,4326) GENERATED ALWAYS AS\n        (ST_SetSRID(ST_MakePoint(lon,lat),4326)::geography) STORED,\n    PRIMARY KEY (event_time_utc, row_id),\n    FOREIGN KEY (row_id, device_id, boot_epoch, seq_no, event_time_utc)\n      REFERENCES target_keys(row_id, device_id, boot_epoch, seq_no, event_time_utc)\n) PARTITION BY RANGE (event_time_utc);\nCREATE INDEX telemetry_gist ON target_telemetry USING gist(position);\nCREATE INDEX telemetry_brin ON target_telemetry USING brin(event_time_utc);\nCREATE INDEX telemetry_track ON target_telemetry(device_id, event_time_utc DESC, row_id DESC)\n    INCLUDE (speed_kmh);\n\nCREATE FUNCTION ensure_telemetry_day(d date) RETURNS void LANGUAGE plpgsql\nSET timezone = 'UTC' SET search_path = public, pg_catalog AS $$\nBEGIN\n    PERFORM pg_advisory_xact_lock(17713, d - DATE '2000-01-01');\n    EXECUTE format('CREATE TABLE IF NOT EXISTS %I PARTITION OF target_telemetry\n                    FOR VALUES FROM (%L) TO (%L)',\n                    'telemetry_'||to_char(d,'YYYYMMDD'), d::timestamptz, (d+1)::timestamptz);\nEND $$;\nSELECT ensure_telemetry_day(current_date + i) FROM generate_series(0,6) AS i;\n\nCREATE TABLE target_quarantine (\n    row_id bigint PRIMARY KEY,\n    device_id text NOT NULL,\n    boot_epoch bigint NOT NULL,\n    seq_no bigint NOT NULL,\n    reason text NOT NULL CHECK (reason IN ('INVALID_TIME','OUT_OF_RANGE','INVALID_COORD','INVALID_SPEED')),\n    rejected boolean GENERATED ALWAYS AS (true) STORED,\n    FOREIGN KEY (row_id, device_id, boot_epoch, seq_no, rejected)\n        REFERENCES target_keys(row_id, device_id, boot_epoch, seq_no, rejected)\n);\nCREATE TABLE geofences (\n    zone_id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,\n    name text NOT NULL UNIQUE,\n    kind text NOT NULL CHECK (kind IN ('hub','industrial','speed','restricted')),\n    limit_kmh smallint CHECK (limit_kmh > 0),\n    boundary geometry(Polygon,4326) NOT NULL CHECK (ST_IsValid(boundary) AND NOT ST_IsEmpty(boundary)),\n    CHECK ((kind='speed') = (limit_kmh IS NOT NULL))\n);\nCREATE INDEX geofences_gist ON geofences USING gist(boundary);\nCREATE TABLE routes (\n    route_id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,\n    path geometry(LineString,4326) NOT NULL CHECK (ST_IsValid(path) AND NOT ST_IsEmpty(path))\n);\nCREATE INDEX routes_gist ON routes USING gist((path::geography));\n\n-- Invoke once per transaction. Source is a frozen, row_id-ordered snapshot.\nCREATE FUNCTION migrate_batch(batch_size integer DEFAULT 10000) RETURNS bigint\nLANGUAGE plpgsql SET timezone = 'UTC' AS $$\nDECLARE\n    lo bigint;\n    hi bigint;\n    d date;\nBEGIN\n    IF batch_size IS NULL OR batch_size < 1 THEN RAISE EXCEPTION 'invalid batch_size'; END IF;\n    SELECT last_row_id INTO STRICT lo FROM migration_checkpoints WHERE job='legacy' FOR UPDATE;\n    SELECT max(row_id) INTO hi FROM\n        (SELECT row_id FROM legacy_gps_raw WHERE row_id>lo ORDER BY row_id LIMIT batch_size) s;\n    IF hi IS NULL THEN RETURN NULL; END IF;\n    FOR d IN SELECT DISTINCT event_time_utc::date FROM legacy_normalized\n             WHERE row_id>lo AND row_id<=hi AND reason IS NULL ORDER BY 1 LOOP\n        PERFORM ensure_telemetry_day(d);\n    END LOOP;\n    WITH batch AS MATERIALIZED (\n        SELECT DISTINCT ON (device_id,boot_epoch,seq_no) *\n        FROM legacy_normalized WHERE row_id>lo AND row_id<=hi\n        ORDER BY device_id,boot_epoch,seq_no,row_id\n    ), claimed AS (\n        INSERT INTO target_keys(row_id,device_id,boot_epoch,seq_no,event_time_utc)\n        SELECT row_id,device_id,boot_epoch,seq_no,\n               CASE WHEN reason IS NULL THEN event_time_utc END FROM batch\n        ON CONFLICT(device_id,boot_epoch,seq_no) DO NOTHING RETURNING row_id\n    ), quarantined AS (\n        INSERT INTO target_quarantine(row_id,device_id,boot_epoch,seq_no,reason)\n        SELECT row_id,device_id,boot_epoch,seq_no,reason\n        FROM batch JOIN claimed USING(row_id) WHERE reason IS NOT NULL\n    )\n    INSERT INTO target_telemetry(row_id,device_id,boot_epoch,seq_no,event_time_utc,lat,lon,speed_kmh)\n    SELECT row_id,device_id,boot_epoch,seq_no,event_time_utc,lat,lon,speed_kmh\n    FROM batch JOIN claimed USING(row_id) WHERE reason IS NULL ORDER BY event_time_utc,row_id;\n    UPDATE migration_checkpoints SET last_row_id=hi WHERE job='legacy';\n    RETURN hi;\nEND $$;\nCOMMIT;\n",
+    "003_timescaledb_hypertable.sql": "-- SQL | 003_timescaledb_hypertable.sql | TimescaleDB 2.15 analytical projection\nBEGIN;\nCREATE EXTENSION IF NOT EXISTS timescaledb;\nCREATE TABLE telemetry_series (\n    event_time_utc timestamptz NOT NULL,\n    row_id bigint NOT NULL,\n    device_id text NOT NULL,\n    speed_kmh double precision NOT NULL CHECK (speed_kmh BETWEEN 0 AND 250),\n    PRIMARY KEY (event_time_utc,row_id)\n);\nSELECT create_hypertable('telemetry_series', by_range('event_time_utc', INTERVAL '1 day'));\nCREATE INDEX series_track ON telemetry_series(device_id, event_time_utc DESC);\nALTER TABLE telemetry_series SET (\n    timescaledb.compress,\n    timescaledb.compress_segmentby = 'device_id',\n    timescaledb.compress_orderby = 'event_time_utc DESC,row_id'\n);\nSELECT add_compression_policy('telemetry_series', INTERVAL '14 days');\nSELECT add_retention_policy('telemetry_series', INTERVAL '180 days');\n\n-- The partitioned ledger is authoritative. Retention affects only this copy.\nCREATE FUNCTION sync_series() RETURNS trigger LANGUAGE plpgsql AS $$\nBEGIN\n    IF TG_OP <> 'INSERT' THEN\n        DELETE FROM telemetry_series WHERE event_time_utc=OLD.event_time_utc AND row_id=OLD.row_id;\n    END IF;\n    IF TG_OP <> 'DELETE' THEN\n        INSERT INTO telemetry_series VALUES (NEW.event_time_utc,NEW.row_id,NEW.device_id,NEW.speed_kmh);\n    END IF;\n    RETURN NULL;\nEND $$;\nCREATE TRIGGER series_writer AFTER INSERT OR UPDATE OR DELETE ON target_telemetry\n    FOR EACH ROW EXECUTE FUNCTION sync_series();\nINSERT INTO telemetry_series SELECT event_time_utc,row_id,device_id,speed_kmh FROM target_telemetry;\n\nCREATE MATERIALIZED VIEW telemetry_hourly_stats WITH (timescaledb.continuous) AS\nSELECT time_bucket(INTERVAL '1 hour',event_time_utc) AS bucket, device_id,\n       count(*) AS packets, avg(speed_kmh) AS avg_speed_kmh, max(speed_kmh) AS max_speed_kmh\nFROM telemetry_series GROUP BY 1,2 WITH NO DATA;\nSELECT add_continuous_aggregate_policy('telemetry_hourly_stats',\n    start_offset => INTERVAL '7 days', end_offset => INTERVAL '1 hour',\n    schedule_interval => INTERVAL '15 minutes');\nCOMMIT;\n",
+    "004_spatial_queries.sql": "-- SQL | 004_spatial_queries.sql | PostgreSQL 16 + PostGIS, one consistent audit snapshot\nBEGIN ISOLATION LEVEL REPEATABLE READ;\nSET LOCAL TIME ZONE 'UTC';\n\nSELECT t.row_id, z.zone_id, z.name, z.limit_kmh\nFROM target_telemetry t JOIN geofences z ON ST_Covers(z.boundary,t.position::geometry)\nORDER BY t.row_id,z.zone_id LIMIT 100;\n\n-- Closest point in a local metric CRS for central/eastern Tatarstan.\nSELECT t.row_id, r.route_id,\n       ST_Transform(ST_ClosestPoint(m.line,m.pt),4326) AS closest,\n       ST_LineLocatePoint(m.line,m.pt) AS fraction,\n       ST_Distance(t.position,r.path::geography) AS distance_m\nFROM target_telemetry t JOIN routes r ON ST_DWithin(t.position,r.path::geography,500)\nCROSS JOIN LATERAL (SELECT ST_Transform(r.path,32639) AS line,\n                            ST_Transform(t.position::geometry,32639) AS pt) m\nORDER BY t.row_id,r.route_id LIMIT 100;\n\nSELECT device_id, event_time_utc::date AS utc_day,\n       ST_MakeLine(position::geometry ORDER BY event_time_utc,row_id) AS track\nFROM target_telemetry GROUP BY 1,2 HAVING count(*)>1 ORDER BY 1,2 LIMIT 100;\n\nCREATE TEMP VIEW audit_source AS\nSELECT DISTINCT ON (device_id,boot_epoch,seq_no) *\nFROM legacy_normalized ORDER BY device_id,boot_epoch,seq_no,row_id;\nCREATE TEMP VIEW audit_target AS\nSELECT row_id,device_id,boot_epoch,seq_no,event_time_utc,lat,lon,speed_kmh,NULL::text AS reason\nFROM target_telemetry\nUNION ALL\nSELECT row_id,device_id,boot_epoch,seq_no,NULL,NULL,NULL,NULL,reason FROM target_quarantine;\n\nWITH counts AS (\n    SELECT (SELECT count(*) FROM legacy_gps_raw) AS source_total,\n           (SELECT count(*) FROM audit_source) AS distinct_keys,\n           (SELECT count(*) FROM target_telemetry) AS valid,\n           (SELECT count(*) FROM target_quarantine) AS quarantined\n)\nSELECT source_total,source_total-distinct_keys AS deduped,valid,quarantined,\n       distinct_keys=valid+quarantined AS ok FROM counts;\n\nWITH s AS (SELECT row_id,device_id,boot_epoch,seq_no,reason FROM audit_source),\n     t AS (SELECT row_id,device_id,boot_epoch,seq_no,reason FROM audit_target)\nSELECT 'missing_in_target' AS issue, x.* FROM (TABLE s EXCEPT TABLE t) x\nUNION ALL\nSELECT 'extra_in_target', x.* FROM (TABLE t EXCEPT TABLE s) x ORDER BY 2;\n\nCREATE TEMP VIEW audit_points AS\nSELECT 'source' AS side,row_id,device_id,event_time_utc,lat,lon,speed_kmh FROM audit_source WHERE reason IS NULL\nUNION ALL\nSELECT 'target',row_id,device_id,event_time_utc,lat,lon,speed_kmh FROM target_telemetry;\n\nWITH canonical AS (\n    SELECT side,(row_id-1)/10000 AS batch,row_id,\n           octet_length(device_id)||':'||device_id||'|'||\n           to_char(event_time_utc,'YYYY-MM-DD\"T\"HH24:MI:SS\"Z\"')||'|'||\n           round(lat::text::numeric,6)||'|'||round(lon::text::numeric,6)||'|'||\n           round(speed_kmh::text::numeric,2)||E'\\n' AS payload\n    FROM audit_points\n), hashes AS (\n    SELECT side,batch,encode(sha256(convert_to(string_agg(payload,'' ORDER BY row_id),'UTF8')),'hex') AS digest\n    FROM canonical GROUP BY side,batch\n)\nSELECT batch,max(digest) FILTER (WHERE side='source') AS source_sha256,\n       max(digest) FILTER (WHERE side='target') AS target_sha256,\n       count(*)=2 AND min(digest)=max(digest) AS ok\nFROM hashes GROUP BY batch ORDER BY batch;\n\nWITH track AS (\n    SELECT side,device_id,speed_kmh,ST_SetSRID(ST_MakePoint(lon,lat),4326) AS pt,\n           lag(ST_SetSRID(ST_MakePoint(lon,lat),4326))\n           OVER (PARTITION BY side,device_id ORDER BY event_time_utc,row_id) AS prev\n    FROM audit_points\n)\nSELECT side,count(DISTINCT device_id) AS vehicles,avg(speed_kmh) AS mean_speed_kmh,\n       coalesce(sum(ST_DistanceSphere(prev,pt)),0)/1000 AS distance_km\nFROM track GROUP BY side ORDER BY side;\n\nSELECT s.row_id, ST_DistanceSphere(ST_SetSRID(ST_MakePoint(s.lon,s.lat),4326),\n                                   t.position::geometry) AS delta_m\nFROM audit_source s JOIN target_telemetry t USING(row_id)\nWHERE s.reason IS NULL AND NOT ST_DWithin(t.position,\n          ST_SetSRID(ST_MakePoint(s.lon,s.lat),4326)::geography,0.5,false)\nORDER BY delta_m DESC,s.row_id;\nROLLBACK;\n"
+  }
+}

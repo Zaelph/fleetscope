@@ -1,0 +1,22 @@
+{
+  "run": {
+    "started_utc": "2026-12-29T12:58:20.677951+00:00",
+    "python": "3.13.13",
+    "sqlite": "3.50.4",
+    "os": "Windows",
+    "machine": "AMD64"
+  },
+  "vehicles": 500,
+  "packets": 50000,
+  "seconds": 0.28155,
+  "packets/sec": 177588.3502042266,
+  "counts": {
+    "ACCEPTED": 50000
+  },
+  "latency_ms": {
+    "p50": 0.005,
+    "p95": 0.0085,
+    "p99": 0.0129
+  },
+  "scope": "single-thread Ingestor.ingest, route check on, prebuilt packets, no HTTP or DB"
+}
